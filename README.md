@@ -27,14 +27,16 @@ Create a directory named "my-folder"
 ## COMMAND AND OUTPUT
 mkdir my-folder
 
-![alt text](<image copy.png>)
+<img width="411" height="39" alt="image" src="https://github.com/user-attachments/assets/f257f26b-2f11-4ba4-96d4-fe101f2098a2" />
+
 
 
 Remove the directory "my-folder"
 
 ## COMMAND AND OUTPUT
 rmdir my-folder
-![alt text](image-1.png)
+<img width="490" height="104" alt="image" src="https://github.com/user-attachments/assets/a6457ee0-03d0-4292-914d-5091c62a7a2f" />
+
 
 Create the file Rose.txt
 
@@ -45,7 +47,8 @@ A clock in a office can never get stolen
 Too many employees watch it all the time
 
 
-![alt text](image-2.png)
+<img width="815" height="497" alt="image" src="https://github.com/user-attachments/assets/a511bac9-b185-4dfe-b003-0a79d768950e" />
+
 
 Create the file hello.txt using echo and redirection
 
@@ -53,7 +56,8 @@ Create the file hello.txt using echo and redirection
 
 echo “hello world” > hello.txt
 type hello.txt
-![alt text](<image copy 2.png>)
+<img width="498" height="158" alt="image" src="https://github.com/user-attachments/assets/72e1cc34-068e-4dc2-a1b7-e7c7d8219039" />
+
 
 Copy the file hello.txt into the file hello1.txt
 
@@ -61,7 +65,8 @@ Copy the file hello.txt into the file hello1.txt
 copy hello.txt hello1.txt
 type hello1.txt
 
-![alt text](image-3.png)
+<img width="528" height="136" alt="image" src="https://github.com/user-attachments/assets/a114b3f7-efed-4538-bce9-aa3fcefebe5b" />
+
 
 
 Remove the file hello1.txt
@@ -70,20 +75,21 @@ Remove the file hello1.txt
 del hello1.txt
 dir hello1.txt
 
+<img width="461" height="238" alt="image" src="https://github.com/user-attachments/assets/ebeb4c47-f602-4ce7-90a5-74b3219f23b4" />
 
-![alt text](image-4.png)
 
 List out the file hello1.txt in the current directory
 
 ## COMMAND AND OUTPUT
 assoc | more
-![alt text](image-5.png)
+<img width="551" height="839" alt="image" src="https://github.com/user-attachments/assets/35deb6e7-0381-4001-892a-1bb44a493716" />
 
 List out all the associated file extensions 
 
 ## COMMAND AND OUTPUT
 fc hello.txt Rose.txt
-![alt text](image-6.png)
+<img width="557" height="246" alt="image" src="https://github.com/user-attachments/assets/47c0086d-fba5-43b6-b64c-b428f9c059e6" />
+
 
 
 Compare the file hello.txt and rose.txt
@@ -102,7 +108,8 @@ pause
 
 
 ## OUTPUT
-![alt text](image-7.png)
+<img width="601" height="246" alt="image" src="https://github.com/user-attachments/assets/1bc9bdbb-07db-43ca-a7d3-48c73cfca1f2" />
+
 
 
 Create a batch file  on the desktop that checks whether a user-input number is odd or not. The script should:
@@ -117,7 +124,7 @@ Handle invalid inputs for the continuation prompt (Y/N) gracefully.
 
 ## OUTPUT
 
-![alt text](image-8.png)
+<img width="409" height="168" alt="image" src="https://github.com/user-attachments/assets/523107b7-70ac-4600-9cec-c7b0aa918258" />
 
 
 Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1 to 5) and displays each number with the label Number:. The output should pause at the end.
@@ -127,7 +134,8 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 ## OUTPUT
 
-![alt text](image-9.png)
+<img width="631" height="241" alt="image" src="https://github.com/user-attachments/assets/b83134d9-028c-4690-9a8d-40f9b24d5f46" />
+
 
 
 Write a batch script to check whether a file named sample.txt exists in the current directory. If the file exists, display the message sample.txt exists. Otherwise, display sample.txt does not exist. Pause the script at the end to view the result.
@@ -139,7 +147,8 @@ Use pause to keep the command window open after displaying the message.
 Expected Output (if the file exists):
 
 ## OUTPUT
-![alt text](image-11.png)
+<img width="496" height="415" alt="image" src="https://github.com/user-attachments/assets/68b52f1e-62c9-4581-8c77-a337cc59269b" />
+
 
 Write a batch script that displays a simple menu with three options:
 Say Hello – Displays the message Hello, World!
@@ -148,8 +157,6 @@ Exit – Exits the script with a goodbye message
 The script should repeatedly display the menu until the user chooses to exit. Use goto statements to handle menu navigation.
 
 
-## OUTPUT
-![alt text](image-12.png)
 
 
 # RESULT:
